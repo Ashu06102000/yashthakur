@@ -1,8 +1,11 @@
+import { inject } from "@vercel/analytics";
 import Router from "./router";
 import { renderCaseStudy, titleCase, plainRole } from "./caseStudy";
 import { initHome, initCaseStudy, transition, refresh } from "./animations";
 
-const homeEl = document.querySelector("[data-home-view]");
+inject();
+
+const homeEl =document.querySelector("[data-home-view]");
 const caseStudyEl = document.querySelector("[data-case-study-view]");
 
 let projects = [];
